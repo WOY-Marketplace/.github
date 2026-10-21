@@ -114,6 +114,7 @@ Submit yours from the Careers page: **[fanmitechllc.com/careers](https://fanmite
 <a href="https://youtube.com/@whatsonyou"><img src="https://img.shields.io/badge/YouTube-111111?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube"></a>
 <a href="https://www.facebook.com/share/17XkKxHKHi/"><img src="https://img.shields.io/badge/Facebook-111111?style=flat-square&logo=facebook&logoColor=1877F2" alt="Facebook"></a>
 <a href="https://pin.it/6TfPjzvol"><img src="https://img.shields.io/badge/Pinterest-111111?style=flat-square&logo=pinterest&logoColor=E60023" alt="Pinterest"></a>
+<a href="https://www.linkedin.com/company/woy-marketplace/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
 
 </div>
 
