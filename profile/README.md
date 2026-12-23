@@ -24,14 +24,14 @@ WOY Marketplace is a free peer-to-peer marketplace that connects local buyers an
   </a>
 </p>
 
-Available on the **App Store** and **Google Play** — or start from [woy-marketplace.com/download](https://woy-marketplace.com/download).
+Available on the **App Store** and **Google Play** — or start from [woymarketplace.com/download](https://woymarketplace.com/download).
 
 <br>
 
-<a href="https://woy-marketplace.com"><img src="https://img.shields.io/badge/Website-111111?style=flat-square" alt="Website"></a>
-<a href="https://woy-marketplace.com/news"><img src="https://img.shields.io/badge/News-111111?style=flat-square" alt="News"></a>
-<a href="https://woy-marketplace.com/support"><img src="https://img.shields.io/badge/Support-111111?style=flat-square" alt="Support"></a>
-<a href="mailto:support@woy-marketplace.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square" alt="Email"></a>
+<a href="https://woymarketplace.com"><img src="https://img.shields.io/badge/Website-111111?style=flat-square" alt="Website"></a>
+<a href="https://woymarketplace.com/news"><img src="https://img.shields.io/badge/News-111111?style=flat-square" alt="News"></a>
+<a href="https://woymarketplace.com/support"><img src="https://img.shields.io/badge/Support-111111?style=flat-square" alt="Support"></a>
+<a href="mailto:support@woymarketplace.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square" alt="Email"></a>
 
 </div>
 
@@ -66,7 +66,7 @@ We believe commerce works better when it's **local**, **social**, and **human**.
 | **Personalized discovery** | A feed built around your preferences, not just a product list |
 | **Social profiles** | Follow sellers, build reputation, and grow a real community presence |
 | **Seller shopfront** | Structure your listings and run your presence like an online shop |
-| **[WOY Pro ✦](https://woy-marketplace.com/premium)** | Optional tools for visibility, performance, and a fuller selling experience — [learn more →](https://woy-marketplace.com/premium) |
+| **[WOY Pro ✦](https://woymarketplace.com/premium)** | Optional tools for visibility, performance, and a fuller selling experience — [learn more →](https://woymarketplace.com/premium) |
 
 Exchanges happen between people. WOY Marketplace does not process payments or handle delivery.
 
@@ -74,7 +74,7 @@ Exchanges happen between people. WOY Marketplace does not process payments or ha
 
 Tips for buying and selling with confidence — clear listings, fair pricing, safe in-person meetings, and account protection:
 
-**[Guides & Tips →](https://woy-marketplace.com/guides)**
+**[Guides & Tips →](https://woymarketplace.com/guides)**
 
 ## Our story
 
@@ -84,11 +84,11 @@ Tips for buying and selling with confidence — clear listings, fair pricing, sa
 
 Why we believe the Internet can feel closer, and what it means to make commerce human, in the founder's own words:
 
-**[WOY Marketplace: The Idea That Buying and Selling Should Feel More Human →](https://woy-marketplace.com/news/buying-selling-should-feel-more-human)**
+**[WOY Marketplace: The Idea That Buying and Selling Should Feel More Human →](https://woymarketplace.com/news/buying-selling-should-feel-more-human)**
 
 ## Support
 
-For support requests, feedback, or comments, contact us at **[support@woy-marketplace.com](mailto:support@woy-marketplace.com)** or through [woy-marketplace.com/support](https://woy-marketplace.com/support).
+For support requests, feedback, or comments, contact us at **[support@woymarketplace.com](mailto:support@woymarketplace.com)** or through [woymarketplace.com/support](https://woymarketplace.com/support).
 
 ## Join the team
 
@@ -98,17 +98,17 @@ Submit yours from the Careers page: **[fanmitechllc.com/careers](https://fanmite
 
 ## Legal
 
-- How we set the rules of the platform — **[Terms of Use](https://woy-marketplace.com/legal/terms)**
-- How we manage your data — **[Privacy Policy](https://woy-marketplace.com/legal/privacy)**
-- How we use cookies — **[Cookie Policy](https://woy-marketplace.com/legal/cookies)**
-- How you can manage your account — **[Account Management](https://woy-marketplace.com/legal/account-management)**
+- How we set the rules of the platform — **[Terms of Use](https://woymarketplace.com/legal/terms)**
+- How we manage your data — **[Privacy Policy](https://woymarketplace.com/legal/privacy)**
+- How we use cookies — **[Cookie Policy](https://woymarketplace.com/legal/cookies)**
+- How you can manage your account — **[Account Management](https://woymarketplace.com/legal/account-management)**
 
 ## Follow us
 
 <div align="center">
 
 <a href="https://x.com/woymarketplace"><img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=FFFFFF" alt="X"></a>
-<a href="https://bsky.app/profile/woy-marketplace.com"><img src="https://img.shields.io/badge/Bluesky-111111?style=flat-square&logo=bluesky&logoColor=0285FF" alt="Bluesky"></a>
+<a href="https://bsky.app/profile/woymarketplace.com"><img src="https://img.shields.io/badge/Bluesky-111111?style=flat-square&logo=bluesky&logoColor=0285FF" alt="Bluesky"></a>
 <a href="https://www.instagram.com/whats.on.you"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram"></a>
 <a href="https://www.tiktok.com/@whats.on.you"><img src="https://img.shields.io/badge/TikTok-111111?style=flat-square&logo=tiktok&logoColor=FFFFFF" alt="TikTok"></a>
 <a href="https://youtube.com/@whatsonyou"><img src="https://img.shields.io/badge/YouTube-111111?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube"></a>
